@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-11-28T00:52:12+00:00",
+  "updatedAt": "2026-11-28T14:46:36+00:00",
   "note": "Public display stats only. Credentials are never stored here.",
   "players": {
     "captain": {
       "memberId": "captain",
       "profileUrl": "https://arena.5eplay.com/data/player/0123zilycb7f",
       "source": "api_v3",
-      "syncedAt": "2026-11-28T00:52:04+00:00",
+      "syncedAt": "2026-11-28T14:46:28+00:00",
       "stats": {
-        "rating": "0.97",
-        "winRate": "50%",
-        "kd": "0.97",
-        "adr": "72.26",
-        "elo": "-1.89"
+        "rating": "0.94",
+        "winRate": "48%",
+        "kd": "0.93",
+        "adr": "70.93",
+        "elo": "-2.31"
       }
     },
     "player1": {
       "memberId": "player1",
       "profileUrl": "https://arena.5eplay.com/data/player/16792729718uci",
       "source": "api_v3",
-      "syncedAt": "2026-11-28T00:52:05+00:00",
+      "syncedAt": "2026-11-28T14:46:30+00:00",
       "stats": {
-        "rating": "1.66",
-        "winRate": "75%",
-        "kd": "1.87",
-        "adr": "118.71",
-        "elo": "+7.36"
+        "rating": "1.50",
+        "winRate": "60%",
+        "kd": "1.63",
+        "adr": "108.34",
+        "elo": "+5.27"
       }
     },
     "player2": {
       "memberId": "player2",
       "profileUrl": "https://arena.5eplay.com/data/player/0324t1dpu5ss",
       "source": "api_v3",
-      "syncedAt": "2026-11-28T00:52:07+00:00",
+      "syncedAt": "2026-11-28T14:46:31+00:00",
       "stats": {
         "rating": "0.00",
         "winRate": "0%",
@@ -44,7 +44,7 @@
       "memberId": "player3",
       "profileUrl": "https://arena.5eplay.com/data/player/0814m8thfvxq",
       "source": "api_v3",
-      "syncedAt": "2026-11-28T00:52:09+00:00",
+      "syncedAt": "2026-11-28T14:46:33+00:00",
       "stats": {
         "rating": "1.18",
         "winRate": "0%",
@@ -57,13 +57,13 @@
       "memberId": "player4",
       "profileUrl": "https://arena.5eplay.com/data/player/0706yempvsli",
       "source": "api_v3",
-      "syncedAt": "2026-11-28T00:52:10+00:00",
+      "syncedAt": "2026-11-28T14:46:35+00:00",
       "stats": {
-        "rating": "1.16",
-        "winRate": "67%",
-        "kd": "1.25",
-        "adr": "81.98",
-        "elo": "+3.04"
+        "rating": "1.10",
+        "winRate": "50%",
+        "kd": "1.12",
+        "adr": "80.22",
+        "elo": "+2.24"
       }
     }
   }
